@@ -1,0 +1,15 @@
+# Changelog
+
+All notable changes to this project are documented here. The format follows
+[Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
+[Semantic Versioning](https://semver.org/).
+
+## [Unreleased]
+
+### Added
+
+- `add_file_routes` for FastAPI, Flask and Litestar, `file_routes` for Django.
+- File conventions: `index.py`, `[name].py`, `[...name].py`, `prefix-[name].py`,
+  `(group)/` folders, method suffixes such as `users.delete.py`, and `_` or `.`
+  prefixes for ignored files.
+- `load_routes` and `parse_path` to support other frameworks.
