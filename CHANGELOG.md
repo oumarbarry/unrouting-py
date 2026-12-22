@@ -6,6 +6,8 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-22
+
 ### Added
 
 - `add_file_routes` for FastAPI, Flask and Litestar, `file_routes` for Django.
@@ -13,3 +15,6 @@ All notable changes to this project are documented here. The format follows
   `(group)/` folders, method suffixes such as `users.delete.py`, and `_` or `.`
   prefixes for ignored files.
 - `load_routes` and `parse_path` to support other frameworks.
+
+[Unreleased]: https://github.com/oumarbarry/unrouting-py/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/oumarbarry/unrouting-py/releases/tag/v0.1.0
