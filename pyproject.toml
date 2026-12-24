@@ -1,6 +1,6 @@
 [project]
 name = "unrouting"
-version = "0.1.0"
+version = "0.1.1"
 description = "Nuxt/Nitro-style file-based routing for FastAPI, Flask, Django and Litestar"
 readme = "README.md"
 authors = [
